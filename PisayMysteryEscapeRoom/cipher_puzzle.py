@@ -8,7 +8,8 @@ class CipherPuzzle(EscapePuzzle):
         print("===== CIPHER TERMINAL =====")
         print("Decode the encrypted message: ")
         print("QJTBZ")
-        print("\nHint: Move each letter one position backward in the alphabet.")
+        print(" ")
+        print("Hint: Move each letter one position backward in the alphabet.")
 
     def check_answer(self, user_answer):
         if self.get_status() or self.is_locked_out():
