@@ -7,7 +7,7 @@ class CodeVault(EscapePuzzle):
 
     def display_puzzle(self):
         print("===== FINAL SECURITY LOCK =====")
-        print("Combine the following clues:")
+        print("Combine the following clues: ")
         print("1. Number of letters in the decoded message from Puzzle 1.")
         print("2. Original security code from Puzzle 2.")
         print("3. Number of puzzles before this vault.")
