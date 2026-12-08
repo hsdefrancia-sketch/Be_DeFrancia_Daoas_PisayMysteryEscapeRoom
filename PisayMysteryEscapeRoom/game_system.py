@@ -62,7 +62,6 @@ def view_attempts():
 
     print(f"Total Incorrect Attempts: {total_attempts}")
 
-
 def solve_current_puzzle():
     current_puzzle = get_current_puzzle()
 
