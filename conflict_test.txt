@@ -1,1 +1,1 @@
-Room status: secured by branch A
+Room status: secured after both branch A and branch B checks.
