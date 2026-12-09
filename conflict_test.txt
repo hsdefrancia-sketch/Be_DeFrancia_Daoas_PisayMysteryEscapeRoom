@@ -1,1 +1,1 @@
-﻿Room status: locked
+Room status: secured by branch A
