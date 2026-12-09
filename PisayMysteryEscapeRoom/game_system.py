@@ -8,7 +8,6 @@ final_vault = CodeVault()
 
 escape_puzzles = [cipher_terminal, logic_console, final_vault]
 
-
 def run_puzzle(puzzle):
     puzzle.display_puzzle()
     user_answer = input("Enter your answer: ")
