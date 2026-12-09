@@ -1,1 +1,1 @@
-Room status: temporarily changed for revert demonstration
+﻿Room status: locked
