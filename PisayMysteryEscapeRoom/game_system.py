@@ -8,6 +8,7 @@ final_vault = CodeVault()
 
 escape_puzzles = [cipher_terminal, logic_console, final_vault]
 
+
 def run_puzzle(puzzle):
     puzzle.display_puzzle()
     user_answer = input("Enter your answer: ")
@@ -49,7 +50,7 @@ def view_progress():
         print(f"{index}. {puzzle.puzzle_name} - {status}")
 
 
-# Step 12 - Display Incorrect Attempt Records
+
 def view_attempts():
     print("===== INCORRECT ATTEMPTS =====")
     total_attempts = 0
@@ -60,6 +61,7 @@ def view_attempts():
         print(f"{puzzle.puzzle_name}: {attempts}")
 
     print(f"Total Incorrect Attempts: {total_attempts}")
+
 
 def solve_current_puzzle():
     current_puzzle = get_current_puzzle()
